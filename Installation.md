@@ -1,9 +1,7 @@
 These are instructions to properly install all dependencies for D2RAssist maphack.
 
 # Step 1. Download source code
-~Download the files from https://github.com/OneXDeveloper/D2RAssist/releases~
-
-We do not have pre-compiled binaries yet. You'll need to figure out how to compile until I get automated builds setup. Hopefully in the next day or so depending on work.
+Download the files from https://github.com/OneXDeveloper/D2RAssist/releases
 
 # Step 2. D2MapApi Setup
 Install D2MapAPI. This maphack REQUIRES this running for it to work. https://github.com/jcageman/d2mapapi The repository contains D2MapApi and a link to the repository.
