@@ -4,7 +4,7 @@ These are instructions to properly install all dependencies for D2RAssist maphac
 Download the files from https://github.com/OneXDeveloper/D2RAssist/releases
 
 # Step 2. D2MapApi Setup
-Install D2MapAPI. This maphack REQUIRES this running for it to work. https://github.com/jcageman/d2mapapi The repository contains D2MapApi and a link to the repository.
+Install D2MapAPI. This maphack REQUIRES this running for it to work. 
 
 ### Step 1. Install Diablo II LOD 1.13C (Downgrade from Blizzard website 1.14)
 Diablo 2: https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2
