@@ -19,7 +19,7 @@ The release comes with an exe for d2mapapi but you need a working copy of d2 lod
 
 This guide will only cover option 1.
 
-### Step 1. Install Diablo II LOD 1.13C (Downgrade from Blizzard website 1.14)
+### Step 1. Install Diablo II LOD 1.13C (Downgrade from Blizzard website 1.14) -- Skip this if you have D2 LoD 1.13c installed.
 Diablo 2: https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2
 
 Diablo 2 LoD: https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2lod
