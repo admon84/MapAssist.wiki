@@ -15,6 +15,10 @@ You can compile more recent versions your self, but that is out of scope for thi
 Download D2 and D2LOD + Patch1.13c from [here](https://drive.google.com/u/0/uc?id=1r63wchtnWmuRbRBBIdeDvW5NMoa-lxle&export=download). Make sure you have ready CD-Keys to install the games. If you have purchased D2 and LOD from blizzard online before, go here for your CD-keys. 
 If you can’t download it for whatever reasons follow the instructions on downloading the official package from blizzard and downgrade it to 1.13c with the instructions down below.
 
+1. Install D2 from that zip
+1. Install D2 LOD from the zip
+1. Run the LODPatch_113c from the zip
+
 # Step 3. Test D2MapApi.
 Go into the files you downloaded from https://github.com/OneXDeveloper/D2RAssist/releases
 
