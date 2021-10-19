@@ -1,7 +1,7 @@
 These are instructions to properly install all dependencies for D2RAssist.
 
 # What you'll need
-- Either the D2RAssist source code (to compile yourself) or a pre-built exe from the [releases page](https://github.com/OneXDeveloper/D2RAssist/releases).
+- Download the source code and compile D2RAssist yourself (instructions coming soon) from the [releases page](https://github.com/OneXDeveloper/D2RAssist/releases).
 - A copy of D2 LoD version 1.13c (we use this for the MH for D2R) with a CD key for it. Ability to play on battle.net not required.
 - The ability to read this in its entirety.
 
