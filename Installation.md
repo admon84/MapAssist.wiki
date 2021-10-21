@@ -6,9 +6,11 @@ These are instructions to properly install all dependencies for D2RAssist.
 - The ability to read this in its entirety.
 
 # Step 1. Obtaining D2RA
-Download the files from https://github.com/OneXDeveloper/D2RAssist/releases
+The recommended way is to compile D2RAssist yourself from source. See compiling wiki page for how-to on that.
 
-You can compile more recent versions your self, but that is out of scope for this wiki page.
+Optionally if you prefer the easy street you can download a pre-compiled binary from my [released pages](https://github.com/OneXDeveloper/D2RAssist/releases).
+
+In either case, the end result will be an exe with a long random string name. That's the exe for the MH. Go to next steps.
 
 # Step 2. D2 LOD Setup for D2mapapi
 
@@ -39,7 +41,7 @@ Should look like this if your d2 installation is the right version and you put t
 ![Working d2mapapi](https://camo.githubusercontent.com/b101438e06adbcddc220a4fd9797ddfb418229a164d0cfe8597b5363cff3f6e9/68747470733a2f2f692e696d6775722e636f6d2f7a77366e5173772e706e67)
 
 # Step 4. Running the Maphack
-Run the D2RAssist.exe with D2MapApi open.
+Run the D2RAssist exe (will have random long name, looks something like `rltda12-12rtdl-....exe`) with D2MapApi open.
 
 If it works an invisible window should open, and an overlay will pop up when you are **in game outside of town with the in-game map turned on**!
 
