@@ -1,14 +1,14 @@
-These are instructions to properly install all dependencies for D2RAssist.
+These are instructions to properly install all dependencies for MapAssist.
 
 # What you'll need
-- Either the D2RAssist source code (to compile yourself) or a pre-built exe from the releases page.
+- Either the MapAssist source code (to compile yourself) or a pre-built exe from the releases page.
 - A copy of D2 LoD version 1.13c (we use this for the MH for D2R) with a CD key for it. Ability to play on battle.net not required.
 - The ability to read this in its entirety.
 
-# Step 1. Obtaining D2RA
-The recommended way is to compile D2RAssist yourself from source. See compiling wiki page for how-to on that.
+# Step 1. Obtaining MapAssist
+The recommended way is to compile MapAssist yourself from source. See compiling wiki page for how-to on that.
 
-Optionally if you prefer the easy street you can download a pre-compiled binary from my [released pages](https://github.com/OneXDeveloper/D2RAssist/releases).
+Optionally if you prefer the easy street you can download a pre-compiled binary from my [released pages](https://github.com/OneXDeveloper/MapAssist/releases).
 
 In either case, the end result will be an exe with a long random string name. That's the exe for the MH. Go to next steps.
 
@@ -22,7 +22,7 @@ If you can’t download it for whatever reasons follow the instructions on downl
 1. Run the LODPatch_113c from the zip
 
 # Step 3. Test D2MapApi.
-Go into the files you downloaded from https://github.com/OneXDeveloper/D2RAssist/releases
+Go into the files you downloaded from https://github.com/OneXDeveloper/MapAssist/releases
 
 Inside should be a folder called D2MapApi.
 
@@ -41,7 +41,7 @@ Should look like this if your d2 installation is the right version and you put t
 ![Working d2mapapi](https://camo.githubusercontent.com/b101438e06adbcddc220a4fd9797ddfb418229a164d0cfe8597b5363cff3f6e9/68747470733a2f2f692e696d6775722e636f6d2f7a77366e5173772e706e67)
 
 # Step 4. Running the Maphack
-Run the D2RAssist exe (will have random long name, looks something like `rltda12-12rtdl-....exe`) with D2MapApi open.
+Run the MapAssist exe (will have random long name, looks something like `rltda12-12rtdl-....exe`) with D2MapApi open.
 
 If it works an invisible window should open, and an overlay will pop up when you are **in game outside of town with the in-game map turned on**!
 

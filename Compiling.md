@@ -1,6 +1,9 @@
 ﻿# How to compile
 
+We have rebranded since these photos were taken but the instructions are the same. Replace everything you see with D2RAssist with MapAssist.
+
 ### 1. Obtain the repository
+Go to [the repository](https://github.com/misterokaygo/MapAssist)
 ![](https://i.imgur.com/DvjF0vH.png)
 
 
