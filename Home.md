@@ -1,3 +1,3 @@
-Welcome to the D2RAssist wiki!
+Welcome to the MapAssist wiki!
 
-# [INSTALLATION INSTRUCTIONS](https://github.com/OneXDeveloper/D2RAssist/wiki/Installation)
+# [INSTALLATION INSTRUCTIONS](https://github.com/OneXDeveloper/MapAssist/wiki/Installation)
