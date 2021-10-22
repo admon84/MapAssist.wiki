@@ -22,21 +22,13 @@ If you can’t download it for whatever reasons follow the instructions on downl
 1. Run the LODPatch_113c from the zip
 
 # Step 3. Test D2MapApi.
-Go into the files you downloaded from https://github.com/OneXDeveloper/MapAssist/releases
+Download pre-compiled d2mapapi (or compile from source) from [the d2mapapi releases page](https://github.com/OneXDeveloper/d2mapapi/releases/)
 
-Inside should be a folder called D2MapApi.
-
-Inside should be a few files. One will be called Run.bat. Right click Run.bat and edit.
-
-Change `.\d2mapapi.exe "C:\Program Files (x86)\Diablo II"`.
-
-For example my Diablo II is installed in .\d2mapapi.exe "G:\Games\Diablo II" So that’s what I change it to.
-
-Save bat.
+Inside should be a few files. One will be called Run.bat.
 
 Double click it to run.
 
-Should look like this if your d2 installation is the right version and you put the right path. If it doesn’t then that means your installation is not 1.13c or you pathed it wrong.
+Should look like this if your d2 installation was found. If it looks different then that means your installation is not 1.13c or it cannot find it.
 
 ![Working d2mapapi](https://camo.githubusercontent.com/b101438e06adbcddc220a4fd9797ddfb418229a164d0cfe8597b5363cff3f6e9/68747470733a2f2f692e696d6775722e636f6d2f7a77366e5173772e706e67)
 
