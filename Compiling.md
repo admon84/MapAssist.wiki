@@ -37,7 +37,7 @@
 ***
 
 
-### 6. At the top of the screen you’ll see Debug -> Any CPU -> Start.
+### 6. At the top of the screen you’ll see Debug -> Any CPU -> Start. We'll be changing these. Don't press Start.
 
 ![](https://i.imgur.com/LOQDIMC.png)
 
