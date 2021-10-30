@@ -8,7 +8,7 @@ These are instructions to properly install all dependencies for MapAssist.
 # Step 1. Obtaining MapAssist
 The recommended way is to compile MapAssist yourself from source. See compiling wiki page for how-to on that.
 
-Optionally if you prefer the easy street you can download a pre-compiled binary from my [released pages](https://github.com/OneXDeveloper/MapAssist/releases).
+Optionally if you prefer the easy street you can download a pre-compiled binary from the [released pages](https://github.com/misterokaygo/MapAssist/releases).
 
 In either case, the end result will be an exe with a long random string name. That's the exe for the MH. Go to next steps.
 
