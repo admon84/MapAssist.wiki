@@ -1,6 +1,8 @@
-# How to compile from the GitHub Repository
+# Compiling
+**This is the compilation guide for those who want to build it from source. To install without compiling, see [the installation guide](https://github.com/OneXDeveloper/MapAssist/wiki/Installation).**
 
 
+## How to compile from the GitHub Repository
 ### 1. Go to the repository [HERE](https://github.com/misterokaygo/MapAssist).
 
 ### Select the 'main' branch (default) and then click the green 'Code' button.
