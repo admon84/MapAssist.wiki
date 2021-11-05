@@ -42,7 +42,7 @@ Congrats 👏
 
 # Additional Guides
 ### How to downgrade from Blizzard website 1.14 to 1.13c.
-### **Skip this step if you have D2 LoD 1.13c installed from URL above**
+### **Skip this step if you have D2 LoD 1.13c installed from another location**
 
 Diablo 2: https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2
 
@@ -50,9 +50,9 @@ Diablo 2 LoD: https://www.blizzard.com/download/confirmation?platform=windows&lo
 
 Install Diablo 2 and Diablo 2 LOD to a directory.
 
-Replace game.exe with: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/game-lod.zip
+Replace your game.exe with: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/game-lod.zip
 
-Download the 1.13 patcher: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113c.exe
+Download the and run the 1.13c patcher: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113c.exe
 
 Once it is done patching it will launch Diablo II, close it and continue instructions. Diablo 2 will probably crash on modern systems, this is okay.
 
