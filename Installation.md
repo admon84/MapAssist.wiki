@@ -52,7 +52,7 @@ Install Diablo 2 and Diablo 2 LOD to a directory.
 
 Replace your game.exe with: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/game-lod.zip
 
-Download the and run the 1.13c patcher: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113c.exe
+Download and run the 1.13c patcher: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113c.exe
 
 Once it is done patching it will launch Diablo II, close it and continue instructions. Diablo 2 will probably crash on modern systems, this is okay.
 
