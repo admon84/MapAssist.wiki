@@ -29,6 +29,11 @@ Copy the URL from the textbox.
 
 ![](https://i.imgur.com/5EkqDKe.png)
 
+### Here you can select which branch you would like to build from the dropdown:
+
+![](https://i.imgur.com/wzRMLrg.png)
+
+
 ***
 
 
