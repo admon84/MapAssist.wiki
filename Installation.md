@@ -14,7 +14,7 @@ In either case, the end result will be an exe with a long random string name. Th
 
 # Step 2. D2 LOD Setup for D2mapapi
 
-Download D2 and D2LOD + Patch1.13c from [here](https://discord.com/channels/@me/899825542889611274/912063462912426004). Make sure you have ready CD-Keys to install the games. If you have purchased D2 and LOD from blizzard online before, go here for your CD-keys. 
+Download D2 and D2LOD + Patch1.13c from [here](https://drive.google.com/file/d/1smkzc8kHnL86Ac1b0JuCN_O9RO9MJ-oQ/view). Make sure you have ready CD-Keys to install the games. If you have purchased D2 and LOD from blizzard online before, go here for your CD-keys. 
 If you can’t download it for whatever reasons follow the instructions on downloading the official package from blizzard and downgrade it to 1.13c with the instructions down below.
 
 1. Install D2 from that zip
