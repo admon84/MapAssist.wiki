@@ -14,33 +14,29 @@ In either case, the end result will be an exe with a long random string name. Th
 
 # Step 2. D2 LOD Setup for D2mapapi
 
-Download D2 and D2LOD + Patch1.13c from [here](https://drive.google.com/file/d/1smkzc8kHnL86Ac1b0JuCN_O9RO9MJ-oQ/view). Make sure you have ready CD-Keys to install the games. If you have purchased D2 and LOD from blizzard online before, go here for your CD-keys. 
+Download D2 and D2LOD + Patch1.13c from [here](https://drive.google.com/file/d/1smkzc8kHnL86Ac1b0JuCN_O9RO9MJ-oQ/view). Make sure you have ready CD-Keys to install the games. If you have purchased D2 and LOD from blizzard online before, go to their website for your CD-keys. 
 If you can’t download it for whatever reasons follow the instructions on downloading the official package from blizzard and downgrade it to 1.13c with the instructions down below.
 
 1. Install D2 from that zip
 1. Install D2 LOD from the zip
 1. Run the LODPatch_113c from the zip
 
-# Step 3. Test D2MapApi.
-Download pre-compiled d2mapapi (or compile from source) from [the d2mapapi releases page](https://github.com/OneXDeveloper/d2mapapi/releases/)
-
-Inside should be a few files. One will be called Run.bat.
-
-Double click it to run.
-
-Should look like this if your d2 installation was found. If it looks different then that means your installation is not 1.13c or it cannot find it.
-
-![Working d2mapapi](https://camo.githubusercontent.com/b101438e06adbcddc220a4fd9797ddfb418229a164d0cfe8597b5363cff3f6e9/68747470733a2f2f692e696d6775722e636f6d2f7a77366e5173772e706e67)
-
 # Step 4. Running the Maphack
-Run the MapAssist exe (will have random long name, looks something like `rltda12-12rtdl-....exe`) with D2MapApi open.
+Run the MapAssist exe (will have random long name, looks something like `rltda12-12rtdl-....exe`).
 
-If it works an invisible window should open, and an overlay will pop up when you are **in game outside of town with the in-game map turned on**!
+If it works an new system tray icon window will open in the bottom right, and an overlay will pop up when you are **in game outside of town with the in-game map turned on**!
 
 Congrats 👏
 
 
 # Additional Guides
+### How to manually specify your path
+- Open `Config.yaml` with notepad and scroll to the bottom. 
+- You will see `D2Path: ''`. Put your entire path to your D2 LOD in there including the `/` at the end. Do not include `game.exe`. Just the folder. 
+
+Example: `D2Path: 'E:\Games\Diablo II\'`.
+
+
 ### How to downgrade from Blizzard website 1.14 to 1.13c.
 ### **Skip this step if you have D2 LoD 1.13c installed from another location**
 
