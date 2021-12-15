@@ -2,7 +2,7 @@
 
 Feel free to contribute a pull request with new features or fixes, the code is under GPL so make sure to please follow the license.
 
-Join the discussion: https://discord.gg/xMC3ZPGK
+Join the discussion: https://discord.gg/uBftrtBE4j
 
 ## ⚠️ Requirements
 - Either the MapAssist source code ([to compile yourself](https://github.com/OneXDeveloper/MapAssist/wiki/Compiling)) or a pre-built exe from the [releases page](https://github.com/OneXDeveloper/MapAssist/releases).
