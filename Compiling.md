@@ -3,7 +3,7 @@
 
 
 ## How to compile from the GitHub Repository
-### 1. Go to the repository [HERE](https://github.com/misterokaygo/MapAssist).
+### 1. Go to the repository [HERE](https://github.com/OneXDeveloper/MapAssist).
 
 Select the 'main' branch (default) and then click the green 'Code' button.
 Copy the URL from the textbox.
