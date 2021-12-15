@@ -32,7 +32,7 @@ Congrats 👏
 # Additional Guides
 ### How to manually specify your path
 - Open `Config.yaml` with notepad and scroll to the bottom. 
-- You will see `D2Path: ''`. Put your entire path to your D2 LOD in there including the `/` at the end. Do not include `game.exe`. Just the folder. 
+- You will see `D2Path: ''`. Put your entire path to your D2 LOD in there including the `\` at the end. Do not include `game.exe`. Just the folder. 
 
 Example: `D2Path: 'E:\Games\Diablo II\'`.
 
