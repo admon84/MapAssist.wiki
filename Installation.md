@@ -21,7 +21,7 @@ If you can’t download it for whatever reasons follow the instructions on downl
 1. Install D2 LOD from the zip
 1. Run the LODPatch_113c from the zip
 
-# Step 4. Running the Maphack
+# Step 3. Running the Maphack
 Run the MapAssist exe (will have random long name, looks something like `rltda12-12rtdl-....exe`).
 
 If it works an new system tray icon window will open in the bottom right, and an overlay will pop up when you are **in game outside of town with the in-game map turned on**!
