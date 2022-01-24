@@ -206,10 +206,24 @@ Ring:
     PlaySoundOnDrop: false
 ```
 
-### **I want to see all items that match certain conditions, how can I do that?**
+### **How do I see all items that match certain conditions?**
 > Use `Any: ` rules, as such:
 ```yaml
 # This will show all rare items
 Any:
   - Qualities: rare
+```
+
+### **How do I search for any +skills?**
+> Use `Any: ` rules, as such:
+```yaml
+# This will show all amulets that add +2 or more to any class skill (Sorceress, Paladin, etc...)
+Amulet:
+  - Class Skills:
+      Any: 2
+
+# This will show all gloves that add +2 or more to any class skill tree (Bow and Crossbow, Javelin and Spear, etc...)
+Gloves:
+  - Class Skill Tree:
+      Any: 2
 ```
