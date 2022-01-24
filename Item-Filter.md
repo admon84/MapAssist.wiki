@@ -5,9 +5,11 @@ The [item filter](https://github.com/OneXDeveloper/MapAssist/blob/main/ItemFilte
 - identified items in a vendor's store, and
 - identified items in your inventory
 
-The default item filter file is meant to be a sample. You are free to edit it to your own liking.
+The item filter is a yaml file with a specific format. Check out some item basics [here](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html), but you can look through this wiki and the default itemfilter.yaml file for examples on how to construct new filters to fit your needs.
 
 If your item filter is not loading properly and giving an error, check to make sure your yaml formatting is valid [here](https://jsonformatter.org/yaml-validator).
+
+The default item filter file is meant to be a sample. You are free to edit it to your own liking.
 
 ## Items on the ground
 - All rules will be tested for items on the ground.
@@ -175,10 +177,18 @@ Crafted:
 ## 💬 FAQ
 
 ### **How do I turn off sounds for individual items?**
-> Add `PlaySoundOnDrop: false` to the rule as such:
+> Add `PlaySoundOnDrop: false` to the rule, as such:
 ```yaml
 # This will show all magic rings, but not play a sound
 Ring:
   - Qualities: magic
     PlaySoundOnDrop: false
+```
+
+### **I want to see all items that match certain conditions, how can I do that?**
+> Use `Any: ` rules, as such:
+```yaml
+# This will show all rare items
+Any:
+  - Qualities: rare
 ```
