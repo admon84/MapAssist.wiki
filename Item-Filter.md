@@ -200,6 +200,13 @@ Crafted:
 ### **Do I need to restart MapAssist when changing the itemfilter.yaml file?**
 > Yes
 
+### **Why doesn't the default item filter include \<insert item you care about\>?**
+> Everyone plays the game differently and we're not going to managing a list that pleases everyone. If we did, it would be as simple as including every item in the game.
+```yaml
+# This rule will please everyone. Doesn't seem very helpful, does it?
+Any:
+```
+
 ### **How do I turn off sounds for individual items?**
 > Add `PlaySoundOnDrop: false` to the rule, as such:
 ```yaml
