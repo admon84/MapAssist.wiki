@@ -1,4 +1,4 @@
-# Item Filter
+# Item Filter!
 
 The [item filter](https://github.com/OneXDeveloper/MapAssist/blob/main/ItemFilter.yaml) will apply to 
 - identified and unidentified items on the ground,
