@@ -198,6 +198,9 @@ Crafted:
 ## 💬 FAQ
 
 ### **How do I turn off sounds for individual items?**
+> Yes
+
+### **Do I need to restart MapAssist when changing the itemfilter.yaml file?**
 > Add `PlaySoundOnDrop: false` to the rule, as such:
 ```yaml
 # This will show all magic rings, but not play a sound
