@@ -62,38 +62,38 @@ Gloves:
   <summary>Click to expand!</summary>
   
 ```yaml
-#   Axes
-#   Wands
-#   Clubs
-#   Scepters
-#   Maces
-#   Hammers
-#   Swords
-#   Daggers
-#   Throwing Knifes
-#   Throwing Axes
-#   Javelins
-#   Spears
-#   Polearms
-#   Staves
-#   Bows
-#   Crossbows
-#   Helms
-#   Armors
-#   Shields
-#   Gloves
-#   Boots
-#   Belts
-#   Circlets
-#   Assassin Katars
-#   Sorceress Orbs
-#   Amazon Bows
-#   Amazon Spears
-#   Amazon Javelins
-#   Druid Helms
-#   Barbarian Helms
-#   Paladin Shields
-#   Necromancer Shields
+Axes:
+Wands:
+Clubs:
+Scepters:
+Maces:
+Hammers:
+Swords:
+Daggers:
+Throwing Knifes:
+Throwing Axes:
+Javelins:
+Spears:
+Polearms:
+Staves:
+Bows:
+Crossbows:
+Helms:
+Armors:
+Shields:
+Gloves:
+Boots:
+Belts:
+Circlets:
+Assassin Katars:
+Sorceress Orbs:
+Amazon Bows:
+Amazon Spears:
+Amazon Javelins:
+Druid Helms:
+Barbarian Helms:
+Paladin Shields:
+Necromancer Shields:
 ```
 </details>
 
@@ -102,9 +102,9 @@ Gloves:
   <summary>Click to expand!</summary>
   
 ```yaml
-#   Normal
-#   Exceptional
-#   Elite
+Normal:
+Exceptional:
+Elite:
 ```
 </details>
 
@@ -113,14 +113,62 @@ Gloves:
   <summary>Click to expand!</summary>
   
 ```yaml
-#   Inferior
-#   Normal
-#   Superior
-#   Magic
-#   Set
-#   Rare
-#   Unique
-#   Crafted
+Inferior:
+Normal:
+Superior:
+Magic:
+Set:
+Rare:
+Unique:
+Crafted:
+```
+</details>
+
+## Item Stats
+<details>
+  <summary>Click to expand!</summary>
+  
+```yaml
+   Ethereal: (true/false)
+   Sockets: [0 - 6]
+   Qualities: [inferior, normal, superior, magic, set, rare, unique, crafted]
+   Defense: (number)
+   Strength: (number)
+   Dexterity: (number)
+   Vitality: (number)
+   Energy: (number)
+   Max Life: (number)
+   Max Mana: (number)
+   Attack Rating: (number)
+   Min Damage: (number)
+   Max Damage: (number)
+   Damage Reduced: (number)
+   Life Steal: (number)
+   Mana Steal: (number)
+   Cold Skill Damage: (number)
+   Lightning Skill Damage: (number)
+   Fire Skill Damage: (number)
+   Poison Skill Damage: (number)
+   Increased Attack Speed: (number)
+   Faster Run Walk: (number)
+   Faster Hit Recovery: (number)
+   Faster Cast Rate: (number)
+   Magic Find: (number)
+   Gold Find: (number)
+   Cold Resist: (number)
+   Lightning Resist: (number)
+   Fire Resist: (number)
+   Poison Resist: (number)
+   All Resist: (number)
+   Skills:
+      <Skill Name>: (number)
+   Skill Charges:
+      <Skill Name>: (number)
+   Class Skill Tree:
+      <Class Tree>: (number)
+   Class Skills:
+      <Class>: (number)
+   All Skills: (number)
 ```
 </details>
 
