@@ -184,7 +184,7 @@ Crafted:
    Enemy Cold Resist: (negative number)
    Enemy Poison Resist: (negative number)
    Skills:
-      <Skill Name>: (number)
+      <Skill Name> or Any: (number)
    Skill Charges:
       <Skill Name>: (number)
    Class Skill Tree:
@@ -214,6 +214,26 @@ Any:
 Ring:
   - Qualities: magic
     PlaySoundOnDrop: false
+```
+
+### **How do skill filters work?**
+> The item filter will properly add up skills between `+ all skills`, `+ class skill`, `+ skill tree skills` and `+ skills`, as such:
+```yaml
+Assassin Katars:
+    # This will show all normal - rare katars where + all skills and + Assassin skills all add up to 3 or greater
+  - Qualities: [Normal, Superior, Magic, Rare]
+    Class Skills:
+      Any: 3
+    # This will show all normal - rare katars where + all skills, + Assassin skills and + to any assassin skill tree
+    # all add up to 3 or greater
+  - Qualities: [Normal, Superior, Magic, Rare]
+    Class Skill Tree:
+      Any: 3
+    # This will show all normal - rare katars where + all skills, + Assassin skills, + to any assassin skill tree,
+    # and + to any skill within the same skill tree all add up to 3 or greater
+  - Qualities: [Normal, Superior, Magic, Rare]
+    Skills:
+      Any: 3
 ```
 
 ### **How do I see all items that match certain conditions?**
