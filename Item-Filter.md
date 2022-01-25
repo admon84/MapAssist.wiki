@@ -13,7 +13,7 @@ The default item filter file is meant to be a sample. You are free to edit it to
 
 ## Items on the ground
 - All rules will be tested for items on the ground.
-- If an item is unidentified, only some item attributes can properly be tested. For instance, a criteria for all resistance can only properly work on items that come unidentified with all resistance (like a Paladin shield) or once identified (like a rare ring). An example of how to properly handle this can be found below.
+- If an item is unidentified, only some item attributes can properly be tested. For instance, a criterion for all resistance can only properly work on items that come unidentified with all resistance (like a Paladin shield) or once identified (like a rare ring). An example of how to properly handle this can be found below.
 
 ```yaml
 # This rule will work on all identified and unidentified Paladin shields
@@ -201,7 +201,7 @@ Crafted:
 > Yes
 
 ### **Why doesn't the default item filter include \<insert item you care about\>?**
-> Everyone plays the game differently and we're not going to managing a list that pleases everyone. If we did, it would be as simple as including every item in the game.
+> Everyone plays the game differently and we're not going to be managing a list that pleases everyone. If we did, it would be as simple as including every item in the game.
 ```yaml
 # This rule will please everyone. Doesn't seem very helpful, does it?
 Any:
