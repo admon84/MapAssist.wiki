@@ -217,7 +217,7 @@ Ring:
 ```
 
 ### **How do skill filters work?**
-> The item filter will properly add up skills between `+ all skills`, `+ class skill`, `+ skill tree skills` and `+ skills`, as such:
+> The item filter will properly add up skills between `+ all skills`, `+ class skills`, `+ class skill tree` and `+ skills`, as such:
 ```yaml
 Assassin Katars:
     # This will show all normal - rare katars where + all skills and + Assassin skills all add up to 3 or greater
