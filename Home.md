@@ -5,8 +5,8 @@ Feel free to contribute a pull request with new features or fixes, the code is u
 Join the discussion: https://discord.gg/uBftrtBE4j
 
 ## ⚠️ Requirements
-- A copy of D2 LoD version 1.13c with a CD key for it. Ability to play on battle.net not required.
 - Either the MapAssist source code ([to compile yourself](https://github.com/OneXDeveloper/MapAssist/wiki/Compiling)) or a pre-built exe from the [releases page](https://github.com/OneXDeveloper/MapAssist/releases).
+- A copy of D2 LoD version 1.13c with a CD key for it. Ability to play on battle.net not required.
 
 ## 📖 Guides
 - [Compiling](https://github.com/OneXDeveloper/MapAssist/wiki/Compiling)
