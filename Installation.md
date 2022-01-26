@@ -62,7 +62,7 @@ If you have any issues or questions, feel free to  join us at [our discord](http
 
 ## Item Filter
 
-MapAssist has a built in item filter. Check out more [here](https://github.com/OneXDeveloper/MapAssist/wiki/Installation).
+MapAssist has a built in item filter. More details [here](https://github.com/OneXDeveloper/MapAssist/wiki/Installation).
 
 # 💬 FAQ
 
