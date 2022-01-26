@@ -11,6 +11,7 @@ Join the discussion: https://discord.gg/uBftrtBE4j
 ## 📖 Guides
 - [Compiling](https://github.com/OneXDeveloper/MapAssist/wiki/Compiling)
 - [Installation](https://github.com/OneXDeveloper/MapAssist/wiki/Installation)
+- [Item Filter](https://github.com/OneXDeveloper/MapAssist/wiki/Item-Filter)
 
 ## 💬 FAQ
 
