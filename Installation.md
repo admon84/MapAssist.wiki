@@ -60,7 +60,7 @@ If you have any issues or questions, feel free to  join us at [our discord](http
    - https://storage.googleapis.com/project-diablo-2-website-public/installer/ProjectD2Installer.exe
    - Project Diablo 2 will be used to run the included MpqFixer to finalize the downgrade. If you do not do this step when downgrading from 1.14, MapAssist will not function properly.
 
-# Item Filter
+## Item Filter
 
 MapAssist has a built in item filter. Check out more [here](https://github.com/OneXDeveloper/MapAssist/wiki/Installation).
 
