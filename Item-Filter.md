@@ -5,7 +5,7 @@ The [item filter](https://github.com/OneXDeveloper/MapAssist/blob/main/ItemFilte
 - identified items in a vendor's store, and
 - identified items in your inventory
 
-The item filter is a yaml file with a specific format. Check out some item basics [here](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html), but you can look through this wiki and the default itemfilter.yaml file for examples on how to construct new filters to fit your needs.
+The item filter is a yaml file with a specific format. Check out [some basics for yaml](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html), but you can look through this wiki and the default itemfilter.yaml file for examples on how to construct new filters to fit your needs.
 
 If your item filter is not loading properly and giving an error, check to make sure your yaml formatting is valid [here](https://jsonformatter.org/yaml-validator).
 
