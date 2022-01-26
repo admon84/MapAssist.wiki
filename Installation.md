@@ -5,9 +5,9 @@ Rest assured, **`this is a MapHack for D2R`** even though most of the steps have
 
 # What you'll need
 
+- The ability to read this in its entirety
 - A copy of Diablo 2 and Diablo2 LOD version 1.13c
 - A build of MapAssist, either from a pre-built release or one you compile yourself
-- The ability to read this in its entirety
 
 # Step 1. D2 LOD Setup
 
@@ -59,6 +59,10 @@ If you have any issues or questions, feel free to  join us at [our discord](http
 6. Install Project Diablo 2.
    - https://storage.googleapis.com/project-diablo-2-website-public/installer/ProjectD2Installer.exe
    - Project Diablo 2 will be used to run the included MpqFixer to finalize the downgrade. If you do not do this step when downgrading from 1.14, MapAssist will not function properly.
+
+# Item Filter
+
+MapAssist has a built in item filter. Check out more [here](https://github.com/OneXDeveloper/MapAssist/wiki/Installation).
 
 # 💬 FAQ
 
