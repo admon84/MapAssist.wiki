@@ -1,97 +1,91 @@
-These are instructions to properly install all dependencies for MapAssist.
+
+These are instructions to properly get MapAssist up and running.
+
+Rest assured, **`this is a MapHack for D2R`** even though most of the steps have to do with getting D2 and D2 LOD installed on your machine.
 
 # What you'll need
-- Either the MapAssist source code (to compile yourself) or a pre-built exe from the releases page.
-- A copy of D2 LoD version 1.13c (we use this for the MH for D2R) with a CD key for it. Ability to play on battle.net not required.
-- The ability to read this in its entirety.
 
-# Step 1. Obtaining MapAssist
-The recommended way is to compile MapAssist yourself from source. See compiling wiki page for how-to on that.
+- A copy of Diablo 2 and Diablo2 LOD version 1.13c
+- A build of MapAssist, either from a pre-built release or one you compile yourself
+- The ability to read this in its entirety
 
-Optionally if you prefer the easy street you can download a pre-compiled binary from the [released pages](https://github.com/OneXDeveloper/MapAssist/releases).
+# Step 1. D2 LOD Setup
 
-In either case, the end result will be an exe with a long random string name. That's the exe for the MH. Go to next steps.
+1. Download D2, D2LOD and Patch1.13c from [here](https://drive.google.com/file/d/1smkzc8kHnL86Ac1b0JuCN_O9RO9MJ-oQ/view).
+2. Make sure you have working CD-Keys
+   - **Any** cd key works, as playing on battle.net is **not** required
+   - If you have purchased D2 and/or LOD from blizzard, go to their website for your CD-keys.
+4. Install D2 from the `Original` folder in the zip from Step 1
+5. Install D2 LOD from the `Expansion` folder in the zip from Step 1
+6. Run the LODPatch_113c from the zip from Step 1
 
-# Step 2. D2 LOD Setup
+If these steps do not work for you for whatever reason, follow the instructions down below in the `Additional Guides` section on how to download the official D2 LoD directly from Blizzard and then downgrade it to 1.13c.
 
-Download D2 and D2LOD + Patch1.13c from [here](https://drive.google.com/file/d/1smkzc8kHnL86Ac1b0JuCN_O9RO9MJ-oQ/view). Make sure you have ready CD-Keys to install the games. If you have purchased D2 and LOD from blizzard online before, go to their website for your CD-keys. 
-If you can’t download it for whatever reasons follow the instructions on downloading the official package from blizzard and downgrade it to 1.13c with the instructions down below.
+# Step 2. Obtaining MapAssist
 
-1. Install D2 from that zip
-1. Install D2 LOD from the zip
-1. Run the LODPatch_113c from the zip
+The recommended way to obtain MapAssist is to compile it from source. See [the compiling wiki](https://github.com/OneXDeveloper/MapAssist/wiki/Compiling) for instructions.
+
+Alternatively, you can download a pre-compiled release and extract the contents of the folder to any location on your computer.
+  - Stable: https://github.com/OneXDeveloper/MapAssist/releases/tag/stable
+  - Beta: https://github.com/OneXDeveloper/MapAssist/releases/tag/beta
+
+In either case, you will get an exe with a random long name, similar to `dafc0f93-4810-4964-84c8-91596e47ef22.exe` and a nice looking Map icon.
 
 # Step 3. Running the Maphack
-Run the MapAssist exe (will have random long name, looks something like `rltda12-12rtdl-....exe`).
 
-If it works an new system tray icon window will open in the bottom right, and an overlay will pop up when you are **in game outside of town with the in-game map turned on**!
+1. Run the MapAssist exe file.
+   - If MapAssist is unable to automatically find your D2 LOD installation, you will be prompted to find your installation when opening up.
+   - Once successful, you will see a new system tray icon at the bottom right of your screen.
+2. Join a game in D2R, walk outside of town, and feast your eyes on the world of Sanctuary. 👏
 
-Congrats 👏
-
+If you have any issues or questions, feel free to  join us at [our discord](https://discord.gg/uBftrtBE4j).
 
 # Additional Guides
-### How to manually specify your path
-- Open `Config.yaml` with notepad and scroll to the bottom. 
-- You will see `D2Path: ''`. Put your entire path to your D2 LOD in there including the `\` at the end. Do not include `game.exe`. Just the folder. 
 
-Example: `D2Path: 'E:\Games\Diablo II\'`.
+## How to downgrade D2 LOD 1.14 from Blizzard's website to 1.13c.
 
+**This is only necessary if you do not have D2 LoD 1.13c installed from another location!**
 
-### How to downgrade from Blizzard website 1.14 to 1.13c.
-### **Skip this step if you have D2 LoD 1.13c installed from another location**
+1. Install Diablo 2.
+   - https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2
+2. Install Diablo 2 LOD.
+   - https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2lod
+3. Replace your game.exe with the one from the below zip.
+   - http://ftp.blizzard.com/pub/diablo2exp/patches/PC/game-lod.zip
+4. Download and run the 1.13c patcher.
+   - http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113c.exe
+5. Once it is done patching, it will launch D2. Close D2 and continue on with these instructions.
+   - Diablo 2 will probably crash on modern systems, this is okay.
+6. Install Project Diablo 2.
+   - https://storage.googleapis.com/project-diablo-2-website-public/installer/ProjectD2Installer.exe
+   - Project Diablo 2 will be used to run the included MpqFixer to finalize the downgrade. If you do not do this step when downgrading from 1.14, MapAssist will not function properly.
 
-Diablo 2: https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2
+# 💬 FAQ
 
-Diablo 2 LoD: https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2lod
+## **Will I get banned?**
 
-Install Diablo 2 and Diablo 2 LOD to a directory.
+> Use at your own risk. We have not heard of any ban reports due to using MapAssist. If and when we do, we will update this wiki accordingly.
 
-Replace your game.exe with: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/game-lod.zip
+## **How does this work?**
 
-Download and run the 1.13c patcher: http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113c.exe
+> MapAssist reads your D2R game's memory for pretty much everything. All the players, monsters, npcs, etc... are rendered on screen after reading the appropriate details from memory.
+> Furthermore, the map seed is read from memory and cross referenced against your D2 LOD installation for details on the layout of the map (how big the map is, where the waypoint is, where the exits are, etc...).
+> Nothing is written or injected into your D2R game.
 
-Once it is done patching it will launch Diablo II, close it and continue instructions. Diablo 2 will probably crash on modern systems, this is okay.
+## **Does this work online or offline?**
+> Both
 
-Install Project Diablo 2: https://storage.googleapis.com/project-diablo-2-website-public/installer/ProjectD2Installer.exe
+## **Do I need D2 and D2 LOD?**
+> Yes
 
-Project Diablo 2 will be used to run the included MpqFixer to finalize the downgrade, if you don't do this step and are downgrading from 1.14 there will be data corruption when launching D2MapApi.
+## **Do I need real CD-Keys?**
 
+> **Any** cd keys for D2 and D2 LOD work, as playing on battle.net is **not** required
 
-# Frequently Asked Questions
+## **Any Viruses?**
 
-Q. **Will I get banned?**
+> Some anti-virus software will alert you with potential issues, but take a look at the source code for yourself. This is an open source project.
 
-A. No guarantees to anything in life. Especially with stuff like this. Use it at your own discretion
+## **I want maphack for D2R. Why so many things about D2/LOD 1.13c?**.
 
-
-Q. **Is it safe?**
-
-A. How this thing works in layman terms, is that it is giving you an overlay map(imagine the program sticking a live hand drawn transparency on your monitor right corner every 50ms) by reading your CLASSIC D2/LOD game file and matching it with your D2R game file. Nothing is written or injected to your actual D2R game.
-
-
-### Q. **Does this work online or offline?**
-A. Both
-
-
-### Q. **Do I need D2 and D2 LOD?**
-A. Yes
-
-
-### Q. **Do I need real CD-Keys?**
-
-A. However you install the D2/LOD games, doesn’t matter, as long as they get installed.
-
-
-### Q. **Any Viruses?**
-
-A. Go scan the source codes. This is open source, if you downloaded from other sources no one can be certain.
-
-
-### Q. **Does it work? Is it officially working?**
-
-A. There wouldn’t be an active community in discord if it weren’t
-
-
-### Q. **So many things about D2/LOD 1.13c. I want maphack for D2R not classic D2**.
-
-A. This MH is for D2R. For it to work, you need the game files for D2/LOD 1.13c. Simple
+> This is a maphack for D2R. For it to work, you need the game files for D2/LOD 1.13c.
