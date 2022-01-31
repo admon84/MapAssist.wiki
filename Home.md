@@ -10,14 +10,17 @@ Join the discussion on discord: https://discord.gg/uBftrtBE4j
 - A copy of Diablo 2 and Diablo2 LOD version 1.13c
 - A build of MapAssist, either from a [pre-built release](https://github.com/OneXDeveloper/MapAssist/releases) or one you [compile yourself](https://github.com/OneXDeveloper/MapAssist/wiki/Compiling)
 
-## Guides
+# Guides
 - [Compiling](https://github.com/OneXDeveloper/MapAssist/wiki/Compiling)
 - [Installation](https://github.com/OneXDeveloper/MapAssist/wiki/Installation)
 - [Item Filter](https://github.com/OneXDeveloper/MapAssist/wiki/Item-Filter)
 
-## 💬 FAQ
+# 💬 FAQ
 
-### **Is MapAssist safe? / Will I get banned?**
+## **Is there an official website?**
+> Yes! [https://mapassist.github.io](https://mapassist.github.io)
+
+## **Is MapAssist safe? / Will I get banned?**
 > Use at your own risk. We have not heard of any ban reports due to using MapAssist. If and when we do, we will update this wiki accordingly.
 
 ## **Does this work online or offline?**
