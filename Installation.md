@@ -29,11 +29,9 @@ Alternatively, you can download a pre-compiled release and extract the contents 
   - Stable: https://github.com/OneXDeveloper/MapAssist/releases/tag/stable
   - Beta: https://github.com/OneXDeveloper/MapAssist/releases/tag/beta
 
-In either case, you will get an exe with a random long name, similar to `dafc0f93-4810-4964-84c8-91596e47ef22.exe` and a nice looking Map icon.
-
 # Step 3. Running the Maphack
 
-1. Run the MapAssist exe file.
+1. Run the MapAssist.exe file.
    - If MapAssist is unable to automatically find your D2 LOD installation, you will be prompted to find your installation when opening up.
    - Once successful, you will see a new system tray icon at the bottom right of your screen.
 2. Join a game in D2R, walk outside of town, and feast your eyes on the world of Sanctuary. 👏
