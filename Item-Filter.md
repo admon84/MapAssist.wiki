@@ -104,9 +104,9 @@ Necromancer Shields:
   <summary>Click to expand!</summary>
   
 ```yaml
-Normal:
-Exceptional:
-Elite:
+Normal
+Exceptional
+Elite
 ```
 </details>
 
@@ -115,14 +115,14 @@ Elite:
   <summary>Click to expand!</summary>
   
 ```yaml
-Inferior:
-Normal:
-Superior:
-Magic:
-Set:
-Rare:
-Unique:
-Crafted:
+Inferior
+Normal
+Superior
+Magic
+Set
+Rare
+Unique
+Crafted
 ```
 </details>
 
