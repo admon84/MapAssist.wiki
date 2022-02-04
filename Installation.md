@@ -1,7 +1,7 @@
 
 These are instructions to properly get MapAssist up and running.
 
-Rest assured, **`this is a MapHack for D2R`** even though most of the steps have to do with getting D2 and D2 LOD installed on your machine.
+Rest assured, **`THIS IS A MAPHACK FOR D2R`** even though most of the steps have to do with getting D2 and D2 LOD installed on your machine.
 
 # What you'll need
 
