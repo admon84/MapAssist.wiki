@@ -6,6 +6,7 @@ Rest assured, **`this is a MapHack for D2R`** even though most of the steps have
 # What you'll need
 
 - The ability to read this in its entirety
+- The ability to understand the step 1 must be performed before step 2 or step 3
 - A copy of Diablo 2 and Diablo2 LOD version 1.13c
 - A build of MapAssist, either from a pre-built release or one you compile yourself
 
