@@ -2,6 +2,8 @@
 
 Feel free to contribute a pull request with new features or fixes. The code is under GPL so make sure to please follow the license.
 
+Rest assured, **`this is a MapHack for D2R`** even though most of the steps have to do with getting D2 and D2 LOD installed on your machine.
+
 Join the discussion on discord: https://discord.gg/uBftrtBE4j
 
 # What you'll need
