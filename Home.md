@@ -22,6 +22,12 @@ Join the discussion on discord: https://discord.gg/uBftrtBE4j
 ## **Is there an official website?**
 > Yes! [https://mapassist.github.io](https://mapassist.github.io)
 
+## **How does this work?**
+
+> MapAssist reads your D2R game's memory for pretty much everything. All the players, monsters, npcs, etc... are rendered on screen after reading the appropriate details from memory.
+> Furthermore, the map seed is read from memory and cross referenced against your D2 LOD installation for details on the layout of the map (how big the map is, where the waypoint is, where the exits are, etc...).
+> Nothing is written or injected into your D2R game.
+
 ## **Is MapAssist safe? / Will I get banned?**
 > Use at your own risk. We have not heard of any ban reports due to using MapAssist. If and when we do, we will update this wiki accordingly.
 
