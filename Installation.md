@@ -41,6 +41,11 @@ If you have any issues or questions, feel free to  join us at [our discord](http
 
 # Additional Guides
 
+## Installing .Net and C++ dependencies
+
+[.NET Framework 4.7.2 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472)
+[Visual C++ for VS 2015 \(x86\)](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+
 ## How to downgrade D2 LOD 1.14 from Blizzard's website to 1.13c.
 
 **This is only necessary if you do not have D2 LoD 1.13c installed from another location!**
