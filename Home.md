@@ -45,6 +45,6 @@ Join the discussion on discord: https://discord.gg/uBftrtBE4j
 
 > Some anti-virus software will alert you with potential issues, but take a look at the source code for yourself. This is an open source project.
 
-## **I want maphack for D2R. Why so many things about D2/LOD 1.13c?**.
+## **I want maphack for D2R. Why so many things about D2/LOD 1.13c?**
 
 > This is a maphack for D2R. For it to work, you need the game files for D2/LOD 1.13c.
