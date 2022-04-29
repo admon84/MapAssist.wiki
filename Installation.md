@@ -19,6 +19,7 @@ Rest assured, **`THIS IS A MAPHACK FOR D2R`** even though most of the steps have
 4. Install D2 from the `Original` folder in the zip from Step 1
 5. Install D2 LOD from the `Expansion` folder in the zip from Step 1
 6. Run the LODPatch_113c from the zip from Step 1
+   - Diablo 2 will probably crash on modern systems, this is okay.
 
 If these steps do not work for you for whatever reason, follow the instructions down below in the `Additional Guides` section on how to download the official D2 LoD directly from Blizzard and then downgrade it to 1.13c.
 
