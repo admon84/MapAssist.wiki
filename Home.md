@@ -2,7 +2,7 @@
 
 Feel free to contribute a pull request with new features or fixes. The code is under GPL so make sure to please follow the license.
 
-Rest assured, **`THIS IS A MAPHACK FOR D2R`** even though most of the steps have to do with getting D2 and D2 LOD installed on your machine.
+Rest assured, **`THIS IS A MAPHACK FOR D2R`** even though most of the steps have to do with getting D2 and D2 LOD installed on your machine. D2 LOD is needed to pull the map data for D2R since they use the same map generation logic.
 
 Join the discussion on discord: https://discord.gg/uBftrtBE4j
 
