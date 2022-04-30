@@ -57,8 +57,10 @@ If you have any issues or questions, feel free to  join us at [our discord](http
    - https://www.blizzard.com/download/confirmation?platform=windows&locale=en_US&product=d2lod
 3. Replace your game.exe with the one from the below zip.
    - http://ftp.blizzard.com/pub/diablo2exp/patches/PC/game-lod.zip
+   - You may need to right click > "Save link as"
 4. Download and run the 1.13c patcher.
    - http://ftp.blizzard.com/pub/diablo2exp/patches/PC/LODPatch_113c.exe
+   - You may need to right click > "Save link as"
 5. Once it is done patching, it will launch D2. Close D2 and continue on with these instructions.
    - Diablo 2 will probably crash on modern systems, this is okay.
 6. Install Project Diablo 2.
