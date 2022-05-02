@@ -263,7 +263,7 @@ Gloves:
 ### **Can I search by item level?**
 > No, item levels are not available and will not be. You can search by area level which is an _okay_ proxy, as such:
 ```yaml
-# This will show all magic rings found in area levels 85
+# This will show all magic rings found in level 85 areas
 Ring:
   - Qualities: magic
     Area Level: 85
