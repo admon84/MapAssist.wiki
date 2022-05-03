@@ -12,7 +12,7 @@ Rest assured, **`THIS IS A MAPHACK FOR D2R`** even though most of the steps have
 
 # Step 1. D2 LOD Setup
 
-1. Download D2, D2LOD and Patch1.13c from [here](https://drive.google.com/file/d/1smkzc8kHnL86Ac1b0JuCN_O9RO9MJ-oQ/view).
+1. Download D2, D2LOD and Patch1.13c from [here](https://drive.google.com/file/d/1smkzc8kHnL86Ac1b0JuCN_O9RO9MJ-oQ/view) or [here](https://pixeldrain.com/u/LJUfqzKF).
 2. Make sure you have working CD-Keys
    - **Any** cd key works, as playing on battle.net is **not** required
    - If you have purchased D2 and/or LOD from blizzard, go to their website for your CD-keys.
