@@ -29,7 +29,7 @@ The recommended way to obtain MapAssist is to compile it from source. See [the c
 
 Alternatively, you can download a pre-compiled release and extract the contents of the folder to any location on your computer.
   - Stable: https://github.com/OneXDeveloper/MapAssist/releases/tag/stable
-  - Beta: https://github.com/OneXDeveloper/MapAssist/releases/tag/beta _**(Currently only support the PTR)**_
+  - Beta: https://github.com/OneXDeveloper/MapAssist/releases/tag/beta
 
 # Step 3. Running the Maphack
 
