@@ -193,7 +193,10 @@ Crafted
    Class Skills:
       <Class> or Any: (number)
    All Skills: (number)
-   Area Level: (number)
+   Min Area Level: (number)
+   Max Area Level: (number)
+   Min Player Level: (number)
+   Max Player Level: (number)
 ```
 </details>
 
