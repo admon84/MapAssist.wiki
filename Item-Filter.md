@@ -197,6 +197,8 @@ Crafted
    Max Area Level: (number)
    Min Player Level: (number)
    Max Player Level: (number)
+   Min Quality Level: (number)
+   Max Quality Level: (number)
 ```
 </details>
 
