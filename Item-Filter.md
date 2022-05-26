@@ -141,6 +141,8 @@ Crafted
    Energy: (number)
    Max Life: (number)
    Max Mana: (number)
+   Enhanced Damage: (number)
+   Enhanced Defense: (number)
    Attack Rating: (number)
    Min Damage: (number)
    Max Damage: (number)
