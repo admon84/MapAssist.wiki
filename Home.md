@@ -9,6 +9,7 @@ Feel free to contribute a pull request with new features or fixes. The code is u
 # What you'll need
 
 - The ability to read
+- An IQ of at least 80
 - A copy of Diablo 2 and Diablo2 LOD version 1.13c
 - A build of MapAssist, either from a [pre-built release](https://github.com/OneXDeveloper/MapAssist/releases) or one you [compile yourself](https://github.com/OneXDeveloper/MapAssist/wiki/Compiling)
 
