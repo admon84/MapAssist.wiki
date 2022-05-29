@@ -225,6 +225,15 @@ Ring:
     PlaySoundOnDrop: false
 ```
 
+### **How do I use a different for individual items?**
+> Add `SoundFile: <name of sound file>.wav` to the rule, as such:
+```yaml
+# This will show all unique rings and play "omg.wav"
+Ring:
+  - Qualities: unique
+    SoundFile: 'omg.wav'
+```
+
 ### **How do skill filters work?**
 > The item filter will properly add up skills between `+ all skills`, `+ class skills`, `+ class skill tree` and `+ skills`, as such:
 ```yaml
