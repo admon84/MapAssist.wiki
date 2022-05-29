@@ -225,7 +225,7 @@ Ring:
     PlaySoundOnDrop: false
 ```
 
-### **How do I use a different for individual items?**
+### **How do I use a different sound for individual items?**
 > Add `SoundFile: <name of sound file>.wav` to the rule, as such:
 ```yaml
 # This will show all unique rings and play "omg.wav"
