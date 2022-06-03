@@ -1,7 +1,7 @@
 # Item Filter
 
 The [item filter](https://github.com/OneXDeveloper/MapAssist/blob/main/ItemFilter.yaml) will apply to 
-- identified and unidentified items on the ground,
+- unidentified items on the ground,
 - identified items in a vendor's store, and
 - identified items in your inventory
 
@@ -282,5 +282,5 @@ Gloves:
 # This will show all magic rings found in level 85 areas
 Ring:
   - Qualities: magic
-    Area Level: 85
+    Min Area Level: 85
 ```
